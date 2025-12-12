@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Галерея рецептів кондитерських виробів</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <h1>Задоволення від кожного шматочка</h1>
+  <p>Кулінарна книга улюблених рецептів</p>
+</header>
+
+<main>
+  <aside class="filters">
+
+    <!-- ТИП ВИРОБУ (перемикачі зверху) -->
+    <div class="filter-section">
+      <h3>Тип виробу</h3>
+      <div class="filter-options">
+        <label class="filter-btn">
+          <input type="radio" name="type" value="all" checked />
+          <span>Скинути фільтр</span>
+        </label>
+
+        <label class="filter-btn">
+          <input type="radio" name="type" value="cake" />
+          <span>Торти</span>
+        </label>
+
+        <label class="filter-btn">
+          <input type="radio" name="type" value="muffin" />
+          <span>Кекси</span>
+        </label>
+
+        <label class="filter-btn">
+          <input type="radio" name="type" value="cookie" />
+          <span>Печиво</span>
+        </label>
+
+        <label class="filter-btn">
+          <input type="radio" name="type" value="pie" />
+          <span>Пироги</span>
+        </label>
+      </div>
+    </div>
+
+    
+    <div class="filter-section">
+      <h3>Калорії у порції</h3>
+      <div class="range-slider">
+        <input type="range" min="100" max="600" value="600" step="50" id="calorieRange" />
+        <div class="range-labels">
+          <span>100 ккал</span>
+          <span>600 ккал</span>
+        </div>
+      </div>
+    </div>
+
+  </aside>
+  <section class="gallery">
+
+    <!-- ТОРТИ (реальні рецепти) -->
+    <article class="card" data-type="cake" data-calories="450">
+      <div class="card-image"><img src="бисквітний торт.jpg" alt="Бісквітний торт"></div>
+      <div class="card-content">
+        <h2>Бісквітний торт</h2>
+        <p class="calories">450 ккал</p>
+        <p class="description">Класичний торт з бісквітних коржів і крему.</p>
+      </div>
+    </article>
+
+    <article class="card" data-type="cake" data-calories="480">
+      <div class="card-image"><img src="медовик.jpeg" alt="Медовик"></div>
+      <div class="card-content">
+        <h2>Медовик</h2>
+        <p class="calories">480 ккал</p>
+        <p class="description">Традиційний торт з медових коржів.</p>
+      </div>
+    </article>
+
+    <article class="card" data-type="cake" data-calories="470">
+      <div class="card-image"><img src="наполеон.jpg" alt="Наполеон"></div>
+      <div class="card-content">
+        <h2>Наполеон</h2>
+        <p class="calories">470 ккал</p>
+        <p class="description">Листковий торт із заварним кремом.</p>
+      </div>
+    </article>
+
+    <article class="card" data-type="cake" data-calories="460">
+      <div class="card-image"><img src="сметанник.jpg" alt="Сметанник"></div>
+      <div class="card-content">
+        <h2>Сметанник</h2>
+        <p class="calories">460 ккал</p>
+        <p class="description">Домашній торт зі сметанковим кремом.</p>
+      </div>
+    </article>
+
+    <article class="card" data-type="cake" data-calories="490">
+      <div class="card-image"><img src="Київ.jpeg" alt="Київський торт"></div>
+      <div class="card-content">
+        <h2>Київський торт</h2>
+        <p class="calories">490 ккал</p>
+        <p class="description">Торт з безе, горіхами та кремом.</p>
+      </div>
+    </article>
+
+    <!-- КЕКСИ -->
+    <article class="card" data-type="muffin" data-calories="320">
+      <div class="card-image"><img src="Класичні кекси.jpg" alt="Класичні кекси"></div>
+      <div class="card-content">
+        <h2>Класичні кекси</h2>
+        <p class="calories">320 ккал</p>
+        <p class="description">М’які та ніжні кекси.</p>
+      </div>
+    </article>
+
+    <article class="card" data-type="muffin" data-calories="300">
+      <div class="card-image"><img src="молочні кекси.jpeg" alt="Молочні кекси"></div>
+      <div class="card-content">
+        <h2>Молочні кекси</h2>
+        <p class="calories">300 ккал</p>
+        <p class="description">Кекси на молочній основі.</p>
+      </div>
+    </article>
+
+    <!-- ПЕЧИВО -->
+    <article class="card" data-type="cookie" data-calories="190">
+      <div class="card-image"><img src="вівсянее печиво.jpg" alt="Вівсяне печиво"></div>
+      <div class="card-content">
+        <h2>Вівсяне печиво</h2>
+        <p class="calories">190 ккал</p>
+        <p class="description">Домашнє печиво з вівсяних пластівців.</p>
+      </div>
+    </article>
+
+    <!-- ПИРОГИ -->
+    <article class="card" data-type="pie" data-calories="400">
+      <div class="card-image"><img src="сирний пирігг.jpg" alt="Сирний пиріг"></div>
+      <div class="card-content">
+        <h2>Сирний пиріг</h2>
+        <p class="calories">400 ккал</p>
+        <p class="description">Пиріг з ніжною сирною начинкою.</p>
+      </div>
+    </article>
+
+   </section>
+</main>
+
+<footer>
+  <p>&copy; 2024 Кулінарна книга. Всі права захищені.</p>
+</footer>
+
+</body>
+</html>
